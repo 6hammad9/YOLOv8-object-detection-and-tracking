@@ -1,0 +1,4 @@
+# secrets and personal data: never commit
+.env
+.env.*
+!.env.example
